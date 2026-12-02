@@ -31,6 +31,7 @@ const SERVICE_CATALOG = [
   { name: "Grafana", slug: "grafana", category: "Monitoring", defaultPort: 3000 },
   { name: "Prometheus", slug: "prometheus", category: "Monitoring", defaultPort: 9090 },
   { name: "Uptime Kuma", slug: "uptime-kuma", category: "Monitoring", defaultPort: 3001 },
+  { name: "SiteWatcher", slug: "sitewatcher", category: "Monitoring", defaultPort: 8080 },
   { name: "Netdata", slug: "netdata", category: "Monitoring", defaultPort: 19999 },
   { name: "Proxmox", slug: "proxmox", category: "Infrastructure", defaultPort: 8006 },
   { name: "Synology", slug: "synology", category: "Infrastructure", defaultPort: 5000 },
